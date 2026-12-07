@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="projet_steno_duo.vcxproj" Id="2fe7f0b2-48ac-4041-8221-ae94864ff9e9" />
+</Solution>
